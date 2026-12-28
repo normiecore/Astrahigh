@@ -1,0 +1,20 @@
+{
+  "name": "riftmine",
+  "version": "1.0.0",
+  "description": "One-thumb orbit mining game",
+  "scripts": {
+    "test": "node --check www/game.js",
+    "start": "cd www && python3 -m http.server 3000 --bind 0.0.0.0",
+    "ios": "cap sync ios"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "dependencies": {
+    "@capacitor/cli": "^8.7.2",
+    "@capacitor/core": "^8.7.2",
+    "@capacitor/haptics": "^8.0.3",
+    "@capacitor/ios": "^8.7.2"
+  }
+}

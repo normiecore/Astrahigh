@@ -1,0 +1,7 @@
+{
+  "appId": "games.riftmine.orbit",
+  "appName": "Riftmine",
+  "webDir": "www",
+  "backgroundColor": "#080e20",
+  "ios": { "contentInset": "never" }
+}
